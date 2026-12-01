@@ -3,160 +3,148 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Buse Cinal — AI, Data & Digital Marketing</title>
-<meta name="description" content="Portfolio of Buse Cinal: AI solutions development, data analysis and digital marketing, based in Toronto.">
+<title>Buse Cinal | AI, Data & Digital Marketing</title>
+<meta name="description" content="Portfolio of Buse Cinal: AI solutions development, data analysis and digital marketing in Toronto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#eef1f5; --surface:#ffffff; --ink:#16233a; --muted:#56637a; --line:#cdd5e0; --accent:#2a52e8; --accent-ink:#ffffff;
-  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
-  --body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#0f1624;--surface:#172033;--ink:#e8edf6;--muted:#9aa7bd;--line:#2a3550;--accent:#7c9bff;--accent-ink:#0f1624}
-}
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#14202e;--muted:#52606f;--line:#dbe0e6;--accent:#0b6b63;--accent-ink:#ffffff;
+--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0e151d;--panel:#16202b;--ink:#e7ecf2;--muted:#9eabba;--line:#26323f;--accent:#5fc4b8;--accent-ink:#0e151d}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
-a{color:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--sans)}
+a{color:var(--accent)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
-header.top b{font:700 1.05rem var(--head)}
-nav a{margin-left:1.25rem;text-decoration:none;color:var(--muted);font-size:.95rem}
-nav a:hover{color:var(--ink)}
-.hero{padding:clamp(3rem,10vw,7rem) 0 clamp(2.5rem,6vw,4.5rem)}
-.hero h1{font:800 clamp(3.2rem,12vw,8.5rem)/.92 var(--head);letter-spacing:-.04em;margin:0}
-.hero p.lead{max-width:34rem;font-size:1.25rem;color:var(--muted);margin:1.75rem 0 2rem}
-.btns{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;text-decoration:none;font-weight:500;border:2px solid var(--ink)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.btn:hover{transform:translateY(-2px)}
-.stack{display:flex;flex-wrap:wrap;gap:.5rem;margin:2.5rem 0 0;padding:0;list-style:none}
-.stack li{padding:.3rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--surface);font-size:.9rem}
-section{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid var(--line)}
-section h2{font:700 clamp(1.8rem,4vw,2.6rem)/1.1 var(--head);letter-spacing:-.02em;margin:0 0 2rem}
-.about{max-width:42rem}
-.projects{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
-.proj{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.5rem;text-decoration:none}
+.layout{max-width:70rem;margin:0 auto;display:grid;grid-template-columns:19rem 1fr;gap:4rem;padding:0 1.5rem}
+aside{position:sticky;top:0;align-self:start;height:100vh;padding:4rem 0 2rem;display:flex;flex-direction:column}
+aside h1{font:600 2.4rem/1.1 var(--serif);margin:0 0 .6rem;letter-spacing:-.01em}
+aside .role{margin:0 0 .25rem;font-weight:500}
+aside .place{margin:0 0 2rem;color:var(--muted)}
+nav ul{list-style:none;margin:0 0 2rem;padding:0}
+nav a{display:block;padding:.35rem 0 .35rem .9rem;border-left:2px solid var(--line);color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink);border-color:var(--accent)}
+.links{margin-top:auto;display:flex;flex-direction:column;gap:.6rem}
+.btn{display:block;text-align:center;padding:.65rem 1rem;border-radius:6px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-weight:500}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn:hover{opacity:.88}
+main{padding:4rem 0 3rem;max-width:44rem}
+section{padding-bottom:3rem}
+h2{font:600 1.6rem/1.2 var(--serif);margin:0 0 1.25rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+h3{font:600 1.05rem/1.4 var(--sans);margin:0}
+.lead{font-size:1.15rem}
+.job{margin-bottom:1.75rem}
+.meta{color:var(--muted);font-size:.93rem;margin:.1rem 0 .5rem}
+ul.pts{margin:0;padding-left:1.15rem}
+ul.pts li{margin-bottom:.3rem}
+dl{margin:0;display:grid;grid-template-columns:11rem 1fr;gap:.6rem 1rem}
+dt{font-weight:600}dd{margin:0;color:var(--muted)}
+.proj{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem 1.25rem;margin-bottom:.75rem;text-decoration:none;color:inherit}
 .proj:hover{border-color:var(--accent)}
-.proj h3{font:700 1.2rem var(--head);margin:0 0 .5rem}
-.proj p{margin:0 0 1rem;color:var(--muted);font-size:.98rem}
-.proj span{margin-top:auto;font-size:.85rem;color:var(--accent);font-weight:500}
-.timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--accent)}
-.timeline li{position:relative;padding-bottom:1.75rem}
-.timeline li::before{content:"";position:absolute;left:-1.95rem;top:.55rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--accent)}
-.timeline h3{font:700 1.15rem var(--head);margin:0}
-.timeline .when{color:var(--muted);font-size:.9rem}
-.edu{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
-.edu h3{font:700 1.1rem var(--head);margin:0}
-.edu p{margin:.2rem 0 0;color:var(--muted)}
-footer{padding:2.5rem 0 3.5rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+.proj p{margin:.2rem 0 0;color:var(--muted);font-size:.95rem}
+footer{color:var(--muted);font-size:.9rem;padding-bottom:3rem}
+@media (max-width:56rem){
+ .layout{display:block}
+ aside{position:static;height:auto;padding:2.5rem 0 1rem}
+ nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1rem}
+ nav a{border:0;padding:.2rem 0}
+ .links{flex-direction:row;flex-wrap:wrap;margin-top:1rem}
+ .btn{flex:1 1 8rem}
+ main{padding-top:1.5rem}
+ dl{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.6rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <b>Buse Cinal</b>
-    <nav aria-label="Main">
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<div class="layout">
+<aside>
+  <h1>Buse Cinal</h1>
+  <p class="role">AI, Data &amp; Digital Marketing</p>
+  <p class="place">Toronto, Ontario</p>
+  <nav aria-label="Sections"><ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+  </ul></nav>
+  <div class="links">
+    <a class="btn primary" href="Buse_Cinal_Resume.pdf">Download resume</a>
+    <a class="btn" href="mailto:Buse.Cinal@georgebrown.ca">Email</a>
+    <a class="btn" href="https://www.linkedin.com/in/busecinal1">LinkedIn</a>
+    <a class="btn" href="https://github.com/BuseCinal">GitHub</a>
+  </div>
+</aside>
 
-  <main>
-    <div class="hero">
-      <h1>Buse<br>Cinal</h1>
-      <p class="lead">I build AI tools and make sense of data, with a marketing background that keeps the work useful to real people. Based in Toronto.</p>
-      <div class="btns">
-        <a class="btn primary" href="#projects">See my projects</a>
-        <a class="btn" href="#contact">Get in touch</a>
-      </div>
-      <ul class="stack" aria-label="Skills">
-        <li>Python</li><li>NLP</li><li>Machine learning</li><li>Data analysis</li><li>Data visualization</li><li>Digital marketing</li><li>Email marketing</li><li>Web design</li>
+<main>
+  <section id="about">
+    <h2>About</h2>
+    <p class="lead">I am a postgraduate student in Applied A.I. Solutions Development, looking for early-career Data Engineer, AI Engineer and Data Analyst roles.</p>
+    <p>I started in inventory data systems, moved through web design, email marketing and content operations, and now build machine learning and NLP projects in Python. I care about clean data, reliable workflows and results that can be measured.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Programming</dt><dd>Python, SQL, R, JavaScript, HTML/CSS</dd>
+      <dt>Data engineering</dt><dd>ETL, data cleaning, data modeling, APIs, JSON, Pandas, NumPy</dd>
+      <dt>Machine learning and AI</dt><dd>Scikit-learn, TensorFlow, PyTorch, NLP</dd>
+      <dt>BI and visualization</dt><dd>Power BI, Tableau, Looker, Excel, A/B testing</dd>
+      <dt>Tools</dt><dd>Jupyter Notebook, GitHub, Linux</dd>
+    </dl>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>Social Media Content Manager, Telus Digital</h3>
+      <p class="meta">Feb 2023 – Apr 2025 · Izmir, Turkey</p>
+      <ul class="pts">
+        <li>Reviewed and analyzed 550+ content items daily with ~90% accuracy.</li>
+        <li>Managed and resolved 55+ weekly reports, reducing SLA response time by 12%.</li>
+        <li>Flagged harmful content with 94% detection success.</li>
+        <li>Provided operational insights to improve global content review workflows.</li>
       </ul>
     </div>
+    <div class="job">
+      <h3>Web Designer &amp; Email Marketing Specialist, Muslu Makina</h3>
+      <p class="meta">Jun 2020 – Jun 2022 · Remote, Istanbul, Turkey</p>
+      <ul class="pts">
+        <li>Redesigned web and landing pages, boosting organic traffic by 20%+.</li>
+        <li>Raised email open rates by 25%, CTR by 15% and ROAS by ~15%.</li>
+        <li>Implemented basic SEO and kept product information accurate across the site.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Junior Data Analyst, TMM Blower</h3>
+      <p class="meta">Jun 2019 – Apr 2020 · Inventory data systems · Izmir, Turkey</p>
+      <ul class="pts">
+        <li>Built the first centralized inventory database, digitizing 1,000+ products.</li>
+        <li>Automated Excel workflows with validation rules, cutting manual entry by 40%.</li>
+        <li>Set data standards that decreased errors by 30%.</li>
+      </ul>
+    </div>
+  </section>
 
-    <section id="about">
-      <h2>About</h2>
-      <div class="about">
-        <p>I'm a Postgraduate Certificate student in Applied A.I. Solutions Development at George Brown College. Before moving into AI, I worked in social media content, email marketing and inventory data systems, so I like projects where data and communication meet.</p>
-        <p>I speak Turkish natively, English professionally and I'm learning French.</p>
-      </div>
-    </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <a class="proj" href="https://github.com/BuseCinal/python-sentiment-analysis"><h3>Sentiment analysis</h3><p>Python project that classifies the sentiment of text.</p></a>
+    <a class="proj" href="https://github.com/BuseCinal/spam-email-classifier"><h3>Spam email classifier</h3><p>Machine learning model that separates spam from legitimate email.</p></a>
+    <a class="proj" href="https://github.com/BuseCinal/nlp-recipe-recommendation-system"><h3>Recipe recommendation system</h3><p>NLP-based system that recommends recipes.</p></a>
+    <a class="proj" href="https://github.com/BuseCinal/ai-text-summarizer"><h3>AI text summarizer</h3><p>Tool that condenses long text into short summaries.</p></a>
+  </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="projects">
-        <a class="proj" href="https://github.com/BuseCinal/python-sentiment-analysis">
-          <h3>Sentiment analysis</h3>
-          <p>Python project that classifies the sentiment of text.</p>
-          <span>View on GitHub</span>
-        </a>
-        <a class="proj" href="https://github.com/BuseCinal/spam-email-classifier">
-          <h3>Spam email classifier</h3>
-          <p>Machine learning model that separates spam from legitimate email.</p>
-          <span>View on GitHub</span>
-        </a>
-        <a class="proj" href="https://github.com/BuseCinal/nlp-recipe-recommendation-system">
-          <h3>Recipe recommendation system</h3>
-          <p>NLP-based system that recommends recipes.</p>
-          <span>View on GitHub</span>
-        </a>
-        <a class="proj" href="https://github.com/BuseCinal/ai-text-summarizer">
-          <h3>AI text summarizer</h3>
-          <p>Tool that condenses long text into short summaries.</p>
-          <span>View on GitHub</span>
-        </a>
-      </div>
-    </section>
-
-    <section id="experience">
-      <h2>Experience</h2>
-      <ol class="timeline">
-        <li>
-          <h3>Social Media Content Manager, TELUS Digital</h3>
-          <div class="when">Feb 2023 – Apr 2025</div>
-          <!-- Add 1–2 sentences about your results here -->
-        </li>
-        <li>
-          <h3>Web Designer &amp; Email Marketing Specialist, Muslu Makina</h3>
-          <div class="when">Jun 2020 – Jun 2022 · Remote, Istanbul</div>
-        </li>
-        <li>
-          <h3>Junior Data Analyst, TMM Blower</h3>
-          <div class="when">Jun 2019 – Apr 2020 · Inventory data systems</div>
-        </li>
-      </ol>
-    </section>
-
-    <section id="education">
-      <h2>Education</h2>
-      <div class="edu">
-        <div><h3>Postgraduate Certificate, Applied A.I. Solutions Development</h3><p>George Brown College, Toronto · 2026–2027</p></div>
-        <div><h3>Certificate in Digital Marketing</h3><p>Tamwood International College, Toronto · 2026</p></div>
-        <div><h3>B.Sc. Management Information Systems</h3><p>Dokuz Eylül University, Turkey · 2023</p></div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Open to junior developer, data and digital marketing roles.</p>
-      <div class="btns">
-        <a class="btn primary" href="https://github.com/BuseCinal">GitHub</a>
-        <!-- Replace with your own links -->
-        <a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN-NAME">LinkedIn</a>
-        <a class="btn" href="mailto:YOUR-EMAIL@example.com">Email</a>
-      </div>
-    </section>
-  </main>
-
+  <section id="education">
+    <h2>Education</h2>
+    <div class="job"><h3>Postgraduate Certificate, Applied A.I. Solutions Development</h3><p class="meta">George Brown College, Toronto · Sep 2026 – Expected 2027</p></div>
+    <div class="job"><h3>Certificate in Digital Marketing</h3><p class="meta">Tamwood International College, Toronto · 2026</p></div>
+    <div class="job"><h3>B.Sc. Management Information Systems</h3><p class="meta">Dokuz Eylül University, Turkey · 2023</p></div>
+    <p><strong>Languages:</strong> Turkish (native), English (professional), French (beginner)</p>
+  </section>
   <footer>© 2026 Buse Cinal</footer>
+</main>
 </div>
 </body>
 </html>
